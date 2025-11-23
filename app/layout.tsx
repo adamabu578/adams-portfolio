@@ -8,9 +8,9 @@ const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Omar ALAOUI DAHBI - Graphic Designer & Frontend Developer",
+  title: "Adamu-Abu - Graphic Designer & Frontend Developer",
   description: "Professional portfolio showcasing graphic design and frontend development projects",
-  generator: "v0.app",
+  generator: "Adamskams",
   icons: {
     icon: [
       {
